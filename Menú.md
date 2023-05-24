@@ -1,4 +1,3 @@
-# **Menú**
 
 ***
 ## **Funcionamiento del menú.**
